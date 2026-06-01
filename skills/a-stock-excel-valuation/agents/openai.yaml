@@ -1,0 +1,7 @@
+interface:
+  display_name: "A股估值 Excel"
+  short_description: "按披露日PE/PS策略生成A股估值表"
+  default_prompt: "Use $a-stock-excel-valuation to generate an A-share valuation Excel workbook from my approved template."
+
+policy:
+  allow_implicit_invocation: true
